@@ -1,0 +1,31 @@
+﻿QUARANTINE (MISSING) -> [TX-1001] Missing field: 'date'
+TX-1002: VALID -> 2026-12-16 | USD 1250.50
+QUARANTINE (MISSING) -> [TX-1003] Missing field: 'date'
+QUARANTINE (FORMAT) -> [TX-1004] Invalid monetary/date format 'USD_ERR': [<class 'decimal.ConversionSyntax'>]
+TX-1005: VALID -> 2026-12-16 | USD 840.26
+QUARANTINE (MISSING) -> [TX-1006] Missing field: 'date'
+TX-1007: VALID -> 2026-12-16 | USD 1250.50
+QUARANTINE (MISSING) -> [TX-1008] Missing field: 'date'
+QUARANTINE (FORMAT) -> [TX-1009] Invalid monetary/date format '$12.4.99': [<class 'decimal.ConversionSyntax'>]
+TX-1010: VALID -> 2026-12-16 | USD 1250.50
+TX-1011: VALID -> 2026-12-16 | USD 840.26
+QUARANTINE (MISSING) -> [TX-1012] Missing field: 'date'
+QUARANTINE (MISSING) -> [TX-1013] Missing field: 'date'
+TX-1014: VALID -> 2026-12-16 | USD 840.26
+QUARANTINE (MISSING) -> [TX-1015] Missing field: 'date'
+QUARANTINE (MISSING) -> [TX-1016] Missing field: 'date'
+QUARANTINE (MISSING) -> [TX-1017] Missing field: 'date'
+QUARANTINE (MISSING) -> [TX-1018] Missing field: 'date'
+QUARANTINE (FORMAT) -> [TX-1019] Invalid monetary/date format 'USD_ERR': [<class 'decimal.ConversionSyntax'>]
+QUARANTINE (FORMAT) -> [TX-1020] Invalid monetary/date format 'N/A': [<class 'decimal.ConversionSyntax'>]
+TX-1021: VALID -> 2026-12-16 | USD 840.26
+QUARANTINE (MISSING) -> [TX-1022] Missing field: 'date'
+QUARANTINE (FORMAT) -> [TX-1023] Invalid monetary/date format 'N/A': [<class 'decimal.ConversionSyntax'>]
+QUARANTINE (FORMAT) -> [TX-1024] Invalid monetary/date format 'USD_ERR': [<class 'decimal.ConversionSyntax'>]
+TX-1025: VALID -> 2026-12-16 | USD 99.90
+TX-1026: VALID -> 2026-12-16 | USD 1250.50
+QUARANTINE (FORMAT) -> [TX-1027] Invalid monetary/date format '$12.4.99': [<class 'decimal.ConversionSyntax'>]
+QUARANTINE (FORMAT) -> [TX-1028] Invalid monetary/date format 'N/A': [<class 'decimal.ConversionSyntax'>]
+QUARANTINE (MISSING) -> [TX-1029] Missing field: 'date'
+QUARANTINE (FORMAT) -> [TX-1030] Invalid monetary/date format '$12.4.99': [<class 'decimal.ConversionSyntax'>]
+Summary: {'valid': 9, 'currency_error': 9, 'missing_field': 12} | Cleaned Total Volume: USD 8462.94
